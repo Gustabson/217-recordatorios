@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:23:16.983Z",
+ "savedAt": "2026-12-06T22:24:05.348Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -17,6 +17,27 @@
      {
       "label": "N.º de cliente",
       "value": "250783"
+     },
+     {
+      "label": "DNI",
+      "value": "8575062"
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-7902469d-7f90-4333-8fc6-5ea52050ac09",
+    "title": "Internet y futbol Mercado 6 de agosto",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": null,
+    "serviceCode": "250848",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "250848"
      },
      {
       "label": "DNI",
@@ -43,6 +64,31 @@
      {
       "label": "N.º de cliente",
       "value": "250783"
+     },
+     {
+      "label": "DNI",
+      "value": "8575062"
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-7902469d-7f90-4333-8fc6-5ea52050ac09::2026-12": {
+    "id": "expense-7902469d-7f90-4333-8fc6-5ea52050ac09::2026-12",
+    "templateId": "expense-7902469d-7f90-4333-8fc6-5ea52050ac09",
+    "month": "2026-12",
+    "title": "Internet y futbol Mercado 6 de agosto",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": null,
+    "dueDate": null,
+    "serviceCode": "250848",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "250848"
      },
      {
       "label": "DNI",
