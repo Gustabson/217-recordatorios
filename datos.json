@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:37:19.582Z",
+ "savedAt": "2026-12-06T22:38:10.331Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -101,6 +101,27 @@
      {
       "label": "Alias",
       "value": "Rokelin.ypf"
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-1dbebdcd-fe80-45a9-9414-796b73530096",
+    "title": "Limsa mercado",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 1,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
      },
      {
       "label": "",
@@ -227,6 +248,31 @@
      {
       "label": "Alias",
       "value": "Rokelin.ypf"
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-1dbebdcd-fe80-45a9-9414-796b73530096::2026-12": {
+    "id": "expense-1dbebdcd-fe80-45a9-9414-796b73530096::2026-12",
+    "templateId": "expense-1dbebdcd-fe80-45a9-9414-796b73530096",
+    "month": "2026-12",
+    "title": "Limsa mercado",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 1,
+    "dueDate": "2026-12-01",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
      },
      {
       "label": "",
