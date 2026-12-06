@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:35:36.083Z",
+ "savedAt": "2026-12-06T22:35:49.783Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -32,7 +32,7 @@
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
-    "dueDay": null,
+    "dueDay": 10,
     "serviceCode": "250848",
     "references": [
      {
@@ -124,8 +124,8 @@
     "subtitle": "",
     "category": "Servicios",
     "amount": null,
-    "dueDay": null,
-    "dueDate": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
     "serviceCode": "250848",
     "references": [
      {
