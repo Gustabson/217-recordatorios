@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="description" content="Recordatorios de gastos, vencimientos y datos de tus agencias.">
+  <title>217 · Recordatorios</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="sync.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="217, inicio" data-page="dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><rect x="2" y="2" width="36" height="36" rx="12" fill="#DDECE3"/><path d="M12 20.5 17.3 26 28.5 14" stroke="#315E4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span><strong>217</strong><small>Recordatorios</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <button class="nav-link" data-page="dashboard"><span class="nav-icon">⌂</span><span>Resumen</span></button>
+        <button class="nav-link" data-page="expenses"><span class="nav-icon">✓</span><span>Gastos</span></button>
+        <button class="nav-link" data-page="bingos"><span class="nav-icon">◉</span><span>Bingos</span></button>
+        <button class="nav-link" data-page="agency"><span class="nav-icon">▤</span><span>Datos</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-card">
+          <span class="privacy-dot"></span>
+          <div><strong>Solo en este dispositivo</strong><small id="storage-status">Guardado automáticamente</small></div>
+        </div>
+        <button class="quiet-button backup-button" data-action="export-backup"><span>↥</span> Descargar respaldo</button>
+        <button class="quiet-button backup-button restore-button" data-action="import-backup"><span>↧</span> Restaurar respaldo</button>
+        <input id="backup-file" type="file" accept="application/json,.json" hidden>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-label"><span class="eyebrow">TU ESPACIO PERSONAL</span><span class="topbar-date" id="today-label"></span></div>
+        <div class="topbar-actions">
+          <button id="sync-button" class="sync-button" type="button" data-action="open-sync" data-state="off" aria-label="Sincronización con GitHub"><span class="sync-dot" aria-hidden="true"></span><span id="sync-label">Sin sincronizar</span></button>
+          <button id="install-app" class="install-button" hidden>Instalar app</button>
+          <button class="button button-primary top-add-button" data-action="new-expense"><span class="plus">+</span> Nuevo gasto</button>
+        </div>
+      </header>
+      <main id="page-root" tabindex="-1"></main>
+      <footer class="app-footer">Tus datos se guardan en este navegador y no se envían a internet.</footer>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
