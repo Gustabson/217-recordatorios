@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:38:14.886Z",
+ "savedAt": "2026-12-06T22:38:28.052Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -117,6 +117,27 @@
     "subtitle": "",
     "amount": null,
     "dueDay": 1,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-92003bfe-4cae-455b-9e71-e26e1c3dca9f",
+    "title": "Alquiler Local 25",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
     "serviceCode": "",
     "references": [
      {
@@ -281,6 +302,31 @@
     ],
     "paid": true,
     "paidAt": "2026-12-06T22:38:11.899Z",
+    "paidAmount": null
+   },
+   "expense-92003bfe-4cae-455b-9e71-e26e1c3dca9f::2026-12": {
+    "id": "expense-92003bfe-4cae-455b-9e71-e26e1c3dca9f::2026-12",
+    "templateId": "expense-92003bfe-4cae-455b-9e71-e26e1c3dca9f",
+    "month": "2026-12",
+    "title": "Alquiler Local 25",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
     "paidAmount": null
    }
   },
