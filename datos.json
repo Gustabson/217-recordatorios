@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:24:54.674Z",
+ "savedAt": "2026-12-06T22:33:11.362Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -42,6 +42,27 @@
      {
       "label": "DNI",
       "value": "8575062"
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-5ea74e40-0980-489f-8c0d-b3df131d3315",
+    "title": "Internet AG 2",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": null,
+    "serviceCode": "226251",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "226251"
+     },
+     {
+      "label": "DNI",
+      "value": "28342791"
      }
     ],
     "activeFrom": "2026-12",
@@ -93,6 +114,31 @@
      {
       "label": "DNI",
       "value": "8575062"
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-5ea74e40-0980-489f-8c0d-b3df131d3315::2026-12": {
+    "id": "expense-5ea74e40-0980-489f-8c0d-b3df131d3315::2026-12",
+    "templateId": "expense-5ea74e40-0980-489f-8c0d-b3df131d3315",
+    "month": "2026-12",
+    "title": "Internet AG 2",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": null,
+    "dueDate": null,
+    "serviceCode": "226251",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "226251"
+     },
+     {
+      "label": "DNI",
+      "value": "28342791"
      }
     ],
     "paid": false,
