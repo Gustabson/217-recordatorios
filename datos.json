@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:33:11.362Z",
+ "savedAt": "2026-12-06T22:35:30.212Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -63,6 +63,27 @@
      {
       "label": "DNI",
       "value": "28342791"
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-a2cb8eff-0685-4655-b0de-cd1dcd64cef9",
+    "title": "Luz AG 2",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 1,
+    "serviceCode": "196023",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "196023"
+     },
+     {
+      "label": "",
+      "value": ""
      }
     ],
     "activeFrom": "2026-12",
@@ -139,6 +160,31 @@
      {
       "label": "DNI",
       "value": "28342791"
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-a2cb8eff-0685-4655-b0de-cd1dcd64cef9::2026-12": {
+    "id": "expense-a2cb8eff-0685-4655-b0de-cd1dcd64cef9::2026-12",
+    "templateId": "expense-a2cb8eff-0685-4655-b0de-cd1dcd64cef9",
+    "month": "2026-12",
+    "title": "Luz AG 2",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 1,
+    "dueDate": "2026-12-01",
+    "serviceCode": "196023",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "196023"
+     },
+     {
+      "label": "",
+      "value": ""
      }
     ],
     "paid": false,
