@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:08:20.378Z",
+ "savedAt": "2026-12-06T23:08:41.681Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -222,11 +222,11 @@
     "subtitle": "",
     "amount": null,
     "dueDay": 10,
-    "serviceCode": "",
+    "serviceCode": "0000111591",
     "references": [
      {
-      "label": "",
-      "value": ""
+      "label": "N° de Cliente",
+      "value": "0000111591"
      },
      {
       "label": "",
@@ -540,11 +540,11 @@
     "amount": null,
     "dueDay": 10,
     "dueDate": "2026-12-10",
-    "serviceCode": "",
+    "serviceCode": "0000111591",
     "references": [
      {
-      "label": "",
-      "value": ""
+      "label": "N° de Cliente",
+      "value": "0000111591"
      },
      {
       "label": "",
