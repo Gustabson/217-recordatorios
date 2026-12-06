@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:19:27.006Z",
+ "savedAt": "2026-12-06T23:19:45.351Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -745,7 +745,7 @@
         "commissionReceived": 2086700,
         "salary": null,
         "costs": 350000,
-        "forms": null
+        "forms": 40
        },
        {
         "income": null,
