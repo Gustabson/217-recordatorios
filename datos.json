@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:39:10.555Z",
+ "savedAt": "2026-12-06T22:39:58.067Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -155,6 +155,27 @@
    {
     "id": "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125",
     "title": "Fondo de mantenimiento L25",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07",
+    "title": "LaMadrid Alquiler",
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
@@ -355,6 +376,31 @@
     "templateId": "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125",
     "month": "2026-12",
     "title": "Fondo de mantenimiento L25",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07::2026-12": {
+    "id": "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07::2026-12",
+    "templateId": "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07",
+    "month": "2026-12",
+    "title": "LaMadrid Alquiler",
     "subtitle": "",
     "category": "Servicios",
     "amount": null,
