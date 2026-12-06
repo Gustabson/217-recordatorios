@@ -1,13 +1,13 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:24:45.134Z",
+ "savedAt": "2026-12-06T22:24:54.674Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
    {
     "id": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c",
-    "title": "Internet local 25",
+    "title": "Internet y futbol Mercado 6 de agosto",
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
@@ -53,7 +53,7 @@
     "id": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c::2026-12",
     "templateId": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c",
     "month": "2026-12",
-    "title": "Internet local 25",
+    "title": "Internet y futbol Mercado 6 de agosto",
     "subtitle": "",
     "category": "Servicios",
     "amount": null,
