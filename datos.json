@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:08:41.681Z",
+ "savedAt": "2026-12-06T23:13:05.323Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -301,8 +301,8 @@
       "value": "8575062"
      }
     ],
-    "paid": false,
-    "paidAt": null,
+    "paid": true,
+    "paidAt": "2026-12-06T23:13:02.816Z",
     "paidAmount": null
    },
    "expense-7902469d-7f90-4333-8fc6-5ea52050ac09::2026-12": {
@@ -326,8 +326,8 @@
       "value": "8575062"
      }
     ],
-    "paid": false,
-    "paidAt": null,
+    "paid": true,
+    "paidAt": "2026-12-06T23:13:01.073Z",
     "paidAmount": null
    },
    "expense-5ea74e40-0980-489f-8c0d-b3df131d3315::2026-12": {
