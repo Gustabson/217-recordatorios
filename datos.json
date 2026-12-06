@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:39:58.067Z",
+ "savedAt": "2026-12-06T22:40:11.739Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -176,6 +176,27 @@
    {
     "id": "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07",
     "title": "LaMadrid Alquiler",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-57b02115-d870-4c97-a350-4d39cb828872",
+    "title": "LaMadrid Luz",
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
@@ -401,6 +422,31 @@
     "templateId": "expense-28bb9045-2fac-4952-ad7c-159a83fb7a07",
     "month": "2026-12",
     "title": "LaMadrid Alquiler",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-57b02115-d870-4c97-a350-4d39cb828872::2026-12": {
+    "id": "expense-57b02115-d870-4c97-a350-4d39cb828872::2026-12",
+    "templateId": "expense-57b02115-d870-4c97-a350-4d39cb828872",
+    "month": "2026-12",
+    "title": "LaMadrid Luz",
     "subtitle": "",
     "category": "Servicios",
     "amount": null,
