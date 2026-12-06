@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:02:04.742Z",
+ "savedAt": "2026-12-06T23:02:24.532Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -619,6 +619,19 @@
     "collection": null,
     "notes": "",
     "id": "bingo-b39c6906-a86a-4c83-a516-c9688d089caa"
+   },
+   {
+    "title": "Bingo Lobo",
+    "agencyId": "agency-2",
+    "deliveredOn": "2026-11-01",
+    "received": 40,
+    "sold": 0,
+    "returned": 40,
+    "returnDueOn": "2026-12-20",
+    "delivered": false,
+    "collection": null,
+    "notes": "",
+    "id": "bingo-f0129405-7b74-4a55-a46f-20b84599d12e"
    }
   ],
   "agencies": [
