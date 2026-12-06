@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:40:24.902Z",
+ "savedAt": "2026-12-06T22:41:45.794Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -227,6 +227,27 @@
      {
       "label": "",
       "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-066169b5-211b-445f-83f7-57c89cabfe49",
+    "title": "LaMadrid Internet",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 25,
+    "serviceCode": "295130",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "295130"
      },
      {
       "label": "",
@@ -503,6 +524,31 @@
      {
       "label": "",
       "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-066169b5-211b-445f-83f7-57c89cabfe49::2026-12": {
+    "id": "expense-066169b5-211b-445f-83f7-57c89cabfe49::2026-12",
+    "templateId": "expense-066169b5-211b-445f-83f7-57c89cabfe49",
+    "month": "2026-12",
+    "title": "LaMadrid Internet",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 25,
+    "dueDate": "2026-12-25",
+    "serviceCode": "295130",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "295130"
      },
      {
       "label": "",
