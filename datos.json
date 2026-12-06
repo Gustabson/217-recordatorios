@@ -1,11 +1,59 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:21:19.564Z",
+ "savedAt": "2026-12-06T22:23:16.983Z",
  "state": {
   "version": 1,
-  "expenseTemplates": [],
-  "entries": {},
+  "expenseTemplates": [
+   {
+    "id": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c",
+    "title": "Internet local 25",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "250783",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "250783"
+     },
+     {
+      "label": "DNI",
+      "value": "8575062"
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   }
+  ],
+  "entries": {
+   "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c::2026-12": {
+    "id": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c::2026-12",
+    "templateId": "expense-c3dca84f-2b63-400a-86ec-055d67a04e3c",
+    "month": "2026-12",
+    "title": "Internet local 25",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "250783",
+    "references": [
+     {
+      "label": "N.º de cliente",
+      "value": "250783"
+     },
+     {
+      "label": "DNI",
+      "value": "8575062"
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   }
+  },
   "bingos": [],
   "agencies": [
    {
