@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:40:11.739Z",
+ "savedAt": "2026-12-06T22:40:24.902Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -197,6 +197,27 @@
    {
     "id": "expense-57b02115-d870-4c97-a350-4d39cb828872",
     "title": "LaMadrid Luz",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-6c81cb00-13a5-4531-86d4-bd0c1215a911",
+    "title": "LaMadrid Limsa",
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
@@ -447,6 +468,31 @@
     "templateId": "expense-57b02115-d870-4c97-a350-4d39cb828872",
     "month": "2026-12",
     "title": "LaMadrid Luz",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
+    "paidAmount": null
+   },
+   "expense-6c81cb00-13a5-4531-86d4-bd0c1215a911::2026-12": {
+    "id": "expense-6c81cb00-13a5-4531-86d4-bd0c1215a911::2026-12",
+    "templateId": "expense-6c81cb00-13a5-4531-86d4-bd0c1215a911",
+    "month": "2026-12",
+    "title": "LaMadrid Limsa",
     "subtitle": "",
     "category": "Servicios",
     "amount": null,
