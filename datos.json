@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:02:57.493Z",
+ "savedAt": "2026-12-06T23:08:20.378Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -201,11 +201,11 @@
     "subtitle": "",
     "amount": null,
     "dueDay": 10,
-    "serviceCode": "",
+    "serviceCode": "284773",
     "references": [
      {
-      "label": "",
-      "value": ""
+      "label": "N° de Cliente",
+      "value": "284773"
      },
      {
       "label": "",
@@ -515,11 +515,11 @@
     "amount": null,
     "dueDay": 10,
     "dueDate": "2026-12-10",
-    "serviceCode": "",
+    "serviceCode": "284773",
     "references": [
      {
-      "label": "",
-      "value": ""
+      "label": "N° de Cliente",
+      "value": "284773"
      },
      {
       "label": "",
@@ -674,73 +674,85 @@
         "income": 16976490,
         "salary": 900000,
         "costs": 280000,
-        "forms": 30
+        "forms": 30,
+        "commissionReceived": null
        },
        {
         "income": 14421100,
         "salary": 800000,
         "costs": 280000,
-        "forms": 30
+        "forms": 30,
+        "commissionReceived": null
        },
        {
         "income": 11567500,
         "salary": 800000,
         "costs": 280000,
-        "forms": 69
+        "forms": 69,
+        "commissionReceived": null
        },
        {
         "income": 13755242,
         "salary": 800000,
         "costs": 280000,
-        "forms": 139
+        "forms": 139,
+        "commissionReceived": null
        },
        {
         "income": 15080000,
         "salary": 850000,
         "costs": 300000,
-        "forms": 65
+        "forms": 65,
+        "commissionReceived": null
        },
        {
         "income": 19342000,
         "salary": 1100000,
         "costs": 300000,
-        "forms": 70
+        "forms": 70,
+        "commissionReceived": null
        },
        {
         "income": 18850000,
         "salary": 930000,
         "costs": 350000,
-        "forms": 30
+        "forms": 30,
+        "commissionReceived": null
        },
        {
         "income": 17000000,
         "salary": 870000,
         "costs": 350000,
-        "forms": 20
+        "forms": 20,
+        "commissionReceived": null
        },
        {
         "income": 16000000,
         "salary": 840000,
         "costs": 350000,
-        "forms": 20
+        "forms": 20,
+        "commissionReceived": null
        },
        {
         "income": 19500000,
         "salary": 1000000,
         "costs": 350000,
-        "forms": 25
+        "forms": 25,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 350000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 350000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        }
       ]
      }
@@ -759,73 +771,85 @@
         "income": null,
         "salary": null,
         "costs": 650000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 650000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 650000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 650000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 650000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": 12420800,
         "salary": 700000,
         "costs": 700000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        },
        {
         "income": 19200000,
         "salary": 1030000,
         "costs": 750000,
-        "forms": 1
+        "forms": 1,
+        "commissionReceived": null
        },
        {
         "income": 17200000,
         "salary": 880000,
         "costs": 750000,
-        "forms": 3
+        "forms": 3,
+        "commissionReceived": null
        },
        {
         "income": 16600000,
         "salary": 900000,
         "costs": 750000,
-        "forms": 6
+        "forms": 6,
+        "commissionReceived": null
        },
        {
         "income": 17800000,
         "salary": 1040000,
         "costs": 750000,
-        "forms": 2
+        "forms": 2,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 750000,
-        "forms": 3
+        "forms": 3,
+        "commissionReceived": null
        },
        {
         "income": null,
         "salary": null,
         "costs": 750000,
-        "forms": null
+        "forms": null,
+        "commissionReceived": null
        }
       ]
      }
