@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:36:02.583Z",
+ "savedAt": "2026-12-06T22:37:19.582Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -80,6 +80,27 @@
      {
       "label": "N.º de cliente",
       "value": "196023"
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-76651ebd-9515-42cf-bfbf-3674c6919f1b",
+    "title": "Alquiler AG2",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "Rokelin.ypf",
+    "references": [
+     {
+      "label": "Alias",
+      "value": "Rokelin.ypf"
      },
      {
       "label": "",
@@ -189,6 +210,31 @@
     ],
     "paid": true,
     "paidAt": "2026-12-06T22:35:33.580Z",
+    "paidAmount": null
+   },
+   "expense-76651ebd-9515-42cf-bfbf-3674c6919f1b::2026-12": {
+    "id": "expense-76651ebd-9515-42cf-bfbf-3674c6919f1b::2026-12",
+    "templateId": "expense-76651ebd-9515-42cf-bfbf-3674c6919f1b",
+    "month": "2026-12",
+    "title": "Alquiler AG2",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "Rokelin.ypf",
+    "references": [
+     {
+      "label": "Alias",
+      "value": "Rokelin.ypf"
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
     "paidAmount": null
    }
   },
