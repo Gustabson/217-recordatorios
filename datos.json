@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T22:38:36.272Z",
+ "savedAt": "2026-12-06T22:39:10.555Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -134,6 +134,27 @@
    {
     "id": "expense-92003bfe-4cae-455b-9e71-e26e1c3dca9f",
     "title": "Alquiler Local 25",
+    "category": "Servicios",
+    "subtitle": "",
+    "amount": null,
+    "dueDay": 10,
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "activeFrom": "2026-12",
+    "archivedFrom": null
+   },
+   {
+    "id": "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125",
+    "title": "Fondo de mantenimiento L25",
     "category": "Servicios",
     "subtitle": "",
     "amount": null,
@@ -327,6 +348,31 @@
     ],
     "paid": true,
     "paidAt": "2026-12-06T22:38:33.771Z",
+    "paidAmount": null
+   },
+   "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125::2026-12": {
+    "id": "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125::2026-12",
+    "templateId": "expense-eaff34ff-7530-42a8-8b60-2f0f65c76125",
+    "month": "2026-12",
+    "title": "Fondo de mantenimiento L25",
+    "subtitle": "",
+    "category": "Servicios",
+    "amount": null,
+    "dueDay": 10,
+    "dueDate": "2026-12-10",
+    "serviceCode": "",
+    "references": [
+     {
+      "label": "",
+      "value": ""
+     },
+     {
+      "label": "",
+      "value": ""
+     }
+    ],
+    "paid": false,
+    "paidAt": null,
     "paidAmount": null
    }
   },
