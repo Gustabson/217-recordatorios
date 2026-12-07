@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-07T14:55:20.455Z",
+ "savedAt": "2026-12-07T15:05:27.587Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -658,6 +658,19 @@
     "collection": null,
     "notes": "",
     "id": "bingo-0cd85955-0384-4df2-8e7e-de868df7ca00"
+   },
+   {
+    "title": "Bingo club zapla",
+    "agencyId": "agency-1",
+    "deliveredOn": "2026-12-01",
+    "received": 10,
+    "sold": 0,
+    "returned": 10,
+    "returnDueOn": "2026-12-12",
+    "delivered": false,
+    "collection": null,
+    "notes": "",
+    "id": "bingo-f6569fcf-b095-460e-87da-c124f018ecb9"
    }
   ],
   "agencies": [
