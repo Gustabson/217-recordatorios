@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-06T23:24:00.189Z",
+ "savedAt": "2026-12-07T14:54:13.943Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -610,10 +610,10 @@
    {
     "title": "Bingo Lobo",
     "agencyId": "agency-1",
-    "deliveredOn": "2026-11-14",
-    "received": 50,
+    "deliveredOn": "2026-12-01",
+    "received": 120,
     "sold": 0,
-    "returned": 50,
+    "returned": 120,
     "returnDueOn": "2026-12-20",
     "delivered": false,
     "collection": null,
