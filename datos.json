@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-07T17:16:38.443Z",
+ "savedAt": "2026-12-07T17:16:45.979Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -637,9 +637,9 @@
     "title": "La Liga",
     "agencyId": "agency-1",
     "deliveredOn": "2026-12-01",
-    "received": 24,
+    "received": 25,
     "sold": 0,
-    "returned": 24,
+    "returned": 25,
     "returnDueOn": "2026-12-27",
     "delivered": false,
     "collection": null,
