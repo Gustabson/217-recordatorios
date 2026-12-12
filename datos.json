@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-12T04:06:49.096Z",
+ "savedAt": "2026-12-12T04:06:53.185Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -551,8 +551,8 @@
       "value": ""
      }
     ],
-    "paid": false,
-    "paidAt": null,
+    "paid": true,
+    "paidAt": "2026-12-12T04:06:50.371Z",
     "paidAmount": null
    },
    "expense-066169b5-211b-445f-83f7-57c89cabfe49::2026-12": {
