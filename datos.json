@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-12T04:06:53.185Z",
+ "savedAt": "2026-12-14T20:38:25.898Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -667,7 +667,7 @@
     "sold": 0,
     "returned": 10,
     "returnDueOn": "2026-12-12",
-    "delivered": false,
+    "delivered": true,
     "collection": null,
     "notes": "",
     "id": "bingo-f6569fcf-b095-460e-87da-c124f018ecb9"
