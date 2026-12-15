@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-14T20:38:25.898Z",
+ "savedAt": "2026-12-15T18:48:28.338Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -671,6 +671,19 @@
     "collection": null,
     "notes": "",
     "id": "bingo-f6569fcf-b095-460e-87da-c124f018ecb9"
+   },
+   {
+    "title": "Bingos zapla",
+    "agencyId": "agency-1",
+    "deliveredOn": "2027-01-01",
+    "received": 50,
+    "sold": 0,
+    "returned": 50,
+    "returnDueOn": "2027-01-16",
+    "delivered": false,
+    "collection": null,
+    "notes": "",
+    "id": "bingo-34eee426-814f-46f7-8e4a-0464d0313c43"
    }
   ],
   "agencies": [
