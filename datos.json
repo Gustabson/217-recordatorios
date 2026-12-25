@@ -1,7 +1,7 @@
 {
  "format": "mi-orden-sync",
  "version": 1,
- "savedAt": "2026-12-25T17:54:53.235Z",
+ "savedAt": "2026-12-25T17:55:36.229Z",
  "state": {
   "version": 1,
   "expenseTemplates": [
@@ -615,7 +615,7 @@
     "sold": 0,
     "returned": 120,
     "returnDueOn": "2026-12-20",
-    "delivered": false,
+    "delivered": true,
     "collection": null,
     "notes": "",
     "id": "bingo-b39c6906-a86a-4c83-a516-c9688d089caa"
@@ -628,7 +628,7 @@
     "sold": 0,
     "returned": 60,
     "returnDueOn": "2026-12-20",
-    "delivered": false,
+    "delivered": true,
     "collection": null,
     "notes": "",
     "id": "bingo-f0129405-7b74-4a55-a46f-20b84599d12e"
